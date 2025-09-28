@@ -13,21 +13,23 @@
         android:id="@+id/editPeso"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Peso (kg)"
+        android:autofillHints=""
+        android:hint="@string/peso_kg"
         android:inputType="numberDecimal" />
 
     <EditText
         android:id="@+id/editAltura"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Altura (m)"
+        android:autofillHints=""
+        android:hint="@string/altura_m"
         android:inputType="numberDecimal" />
 
     <Button
         android:id="@+id/btnCalcular"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Calcular IMC"
+        android:text="@string/calcular_imc"
         android:backgroundTint="@color/orange"
         android:textColor="@color/white"/>
 
